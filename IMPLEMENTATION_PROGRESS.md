@@ -12,7 +12,7 @@ The final owner prompt supplies source URL, public OAuth client ID, output setup
 - Isolated connector integration tab tested create, readback, update, repeat update without duplication, and formula-like literal text. Only this newly created test tab was removed. This does NOT verify website OAuth or application live synchronization.
 - Website connection status now requires a successful authenticated API response; callback alone is insufficient. Tokens remain in memory. Owner website OAuth interaction still pending.
 - Research Inbox adds industry/priority filters, retaining search, selection, duplicate checks and explicit promotion. No prospects were promoted in production for testing.
-- Tests: 65/65 pass after integration defaults and guards; production static build passes. Final status/print regression check passes 65/65 after updating the OAuth test to require API verification before connected status.
+- Tests: 66/66 pass after integration defaults and guards; production static build passes. Final status/print regression check passes 66/66 after updating the OAuth test to require API verification before connected status.
 - Print CSS now defaults to US Letter, wraps report text and tables, repeats table headers, avoids splitting rows and keeps headings with following text. Six fictional HTML QA fixtures use the actual proposal/results renderers and a table stress fixture. Headless Chrome print commands returned without PDF files, so saved PDFs, pagination, audit reports and A4 selection remain UNVERIFIED. No successful PDF verification is claimed.
 - Production merge/deployment and actual website browser inspection remain pending. Keep app usable locally if Google interaction is needed.
 
