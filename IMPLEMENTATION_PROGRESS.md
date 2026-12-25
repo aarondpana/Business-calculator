@@ -7,7 +7,7 @@ Upgrade the existing dependency-free Pages application into Today, CRM, Diagnost
 - Canonical source: `C:\Users\user\OneDrive\Desktop\ChatGPT\Codex\Build AP Consulting Tools\outputs\Business-calculator`.
 - Latest main: `61a06ed9be37f42bcbf60d4c3545f8905dd2650d`.
 - Recovery branch: `backup/ap-tools-pre-v2-61a06ed`.
-- Feature branch: `feature/ap-tools-2` (remote currently still at baseline; local additions pending checkpoint).
+- Feature branch: `feature/ap-tools-2` (latest foundation checkpoint bae9fcb; UI/QA changes pending final checkpoint).
 - This canonical folder has no `.git` directory; the remote GitHub connector is used for commits/branches. The older Documents repository was not moved, reset or cleaned.
 
 ## Completed
@@ -18,16 +18,18 @@ Upgrade the existing dependency-free Pages application into Today, CRM, Diagnost
 - `dist/v2-data.mjs`: schema 2 local records, atomic envelope writes, stale-tab detection, explicit idempotent legacy migration, backup validation, versioned records and pending queue.
 - `dist/v2-sheets.mjs`: memory-only GIS token flow, read-only source adapter, exact output allowlist, explicit missing-tab setup, header checks, RAW values, record-ID lookup, revision conflict checks, readback verification and bounded queue retries.
 - `dist/v2-domain.mjs`: deterministic follow-ups, eligibility/opt-out controls, priority explanations, duplicate candidates, EN/ES templates, project/session generation, KPI-compatible economics, capacity and weekly scorecard models.
-- `tests/v2.test.mjs` added; targeted test run in progress when this checkpoint was written (collect session 32438 if still available).
+- `tests/v2.test.mjs`: 27 new targeted tests pass. With the original suite, 61 checks pass.
+- Seven-workspace UI is implemented and locally browser-tested, including fictional CRM/contact/proposal/project lifecycle flows, four sessions, financial scenarios and 390-pixel layouts.
+- Google setup instructions, implementation report, PR-only verification workflow and compatibility reset hooks are implemented.
 
 ## External status and boundaries
 Connected-account inspection found AP Tools CRM with one existing tab `Sheet1`; no spreadsheet content or permissions were changed. Source URL and public web OAuth client ID are missing. Website OAuth is not configured by connector access. No production setup approval or real operational write has occurred. Keep both disabled. Use mocked tests for source mutation rejection; never attempt a production source write.
 
 ## Current phase / next task
-Collect and fix targeted v2 tests. Then implement the seven-workspace UI and Settings with explicit migration/setup confirmations, source tab/header mapping, record editors, message drafts and Today queue. Connect existing calculators via compatibility routes rather than rewriting formulas. Add a PR-only CI workflow, comprehensive tests, setup guide and final implementation report. Commit a recoverable checkpoint to the feature branch and prepare a PR. Do not merge or deploy the review branch without approval.
+Final validation/review phase. Run the full suite and static build after final changes, push a non-destructive checkpoint to feature/ap-tools-2, open a draft PR and verify its test/build check. Record the PR URL and head SHA here. Do not merge/deploy or activate production spreadsheet writes. After review, the exact next external tasks are owner Google Cloud setup, source URL configuration, production schema setup approval and authorized live integration verification.
 
-## Pending verification
-Browser UI/mobile/print testing; mock synchronization and conflict tests completion; all regression tests and production build after UI wiring. No v2 UI, real OAuth connection, source refresh, output setup or production deployment is claimed complete yet.
+## Tested and remaining verification
+Local UI/mobile checks and mock adapter tests passed. A calculator-reset decoration issue was observed and corrected; pricing breakdown remains after reset. Native print timed out in the embedded browser: saved PDF output/pagination remain unverified. Real OAuth, source refresh, output setup and production synchronization are NOT configured or verified. No 2.0 production deployment is claimed.
 
 ## Remaining business decisions
 Final program names and pricing, $3,995 approval, payment terms, session timing, exclusions and target-customer thresholds. Keep editable/proposed until approved. No guarantees are introduced.
