@@ -1,3 +1,26 @@
+# AP Consulting Tools 2.0 — current implementation progress
+
+## Current authorized finishing checkpoint
+The final owner prompt supplies source URL, public OAuth client ID, output setup approval, merge authorization and deployment authorization. Earlier statements below about missing configuration or lack of merge authorization are historical and superseded.
+
+- Canonical source: `C:\Users\user\OneDrive\Desktop\ChatGPT\Codex\Build AP Consulting Tools\outputs\Business-calculator`.
+- Existing PR #1 remains open on feature/ap-tools-2; parent 03c033983eb4b31d7fbe925f3d0fa5050d9e0ae6. Final changes are being committed for CI before merge.
+- Supplied public OAuth ID and source ID are application defaults. Empty prior connection settings adopt defaults without replacing owner business settings or records.
+- Source metadata verified (33 tabs). Bounded read verified the nine actual Master Lead List headers. Default maps Business Name, Phone Number, Email Address, Website and Consulting Notes; absent fields are not invented. No actual business data is committed.
+- Fixed source-ID rejection supplements the output allowlist. Source adapter remains read-only. No source mutation was attempted.
+- All 13 canonical operational tabs created in AP Tools CRM. Every header authenticated-readback verified. New headers frozen and styled; numeric formats applied. Sheet1 remains; its bounded A1:Z20 cell snapshot is unchanged. Repeated metadata planning finds no missing tabs.
+- Isolated connector integration tab tested create, readback, update, repeat update without duplication, and formula-like literal text. Only this newly created test tab was removed. This does NOT verify website OAuth or application live synchronization.
+- Website connection status now requires a successful authenticated API response; callback alone is insufficient. Tokens remain in memory. Owner website OAuth interaction still pending.
+- Research Inbox adds industry/priority filters, retaining search, selection, duplicate checks and explicit promotion. No prospects were promoted in production for testing.
+- Tests: 65/65 pass after integration defaults and guards; production static build passes. Final status/print regression check passes 65/65 after updating the OAuth test to require API verification before connected status.
+- Print CSS now defaults to US Letter, wraps report text and tables, repeats table headers, avoids splitting rows and keeps headings with following text. Six fictional HTML QA fixtures use the actual proposal/results renderers and a table stress fixture. Headless Chrome print commands returned without PDF files, so saved PDFs, pagination, audit reports and A4 selection remain UNVERIFIED. No successful PDF verification is claimed.
+- Production merge/deployment and actual website browser inspection remain pending. Keep app usable locally if Google interaction is needed.
+
+## Exact next action
+Commit final changes to existing feature branch; require green CI; mark existing PR ready and merge. Verify Pages run and production UI. Use production Google controls, request owner interaction only for actual popup. Complete website source/read/write/idempotency checks after successful authorization. Generate and inspect saved PDFs if browser tooling permits.
+
+## Earlier implementation audit history (superseded where noted above)
+
 # AP Consulting Tools 2.0 — persistent implementation progress
 
 ## Objective and fixed requirements
