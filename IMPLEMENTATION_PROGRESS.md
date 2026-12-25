@@ -7,7 +7,7 @@ Upgrade the existing dependency-free Pages application into Today, CRM, Diagnost
 - Canonical source: `C:\Users\user\OneDrive\Desktop\ChatGPT\Codex\Build AP Consulting Tools\outputs\Business-calculator`.
 - Latest main: `61a06ed9be37f42bcbf60d4c3545f8905dd2650d`.
 - Recovery branch: `backup/ap-tools-pre-v2-61a06ed`.
-- Feature branch: `feature/ap-tools-2` (implementation checkpoint caea77d516fb1babc48e2ca5fef74c331acea8a6; final message-template guard/CI verification follows).
+- Feature branch: `feature/ap-tools-2` (latest implementation 506cd8107a9c1784a8151892f203c6443bac21f9; draft PR https://github.com/aarondpana/Business-calculator/pull/1).
 - This canonical folder has no `.git` directory; the remote GitHub connector is used for commits/branches. The older Documents repository was not moved, reset or cleaned.
 
 ## Completed
@@ -26,10 +26,16 @@ Upgrade the existing dependency-free Pages application into Today, CRM, Diagnost
 Connected-account inspection found AP Tools CRM with one existing tab `Sheet1`; no spreadsheet content or permissions were changed. Source URL and public web OAuth client ID are missing. Website OAuth is not configured by connector access. No production setup approval or real operational write has occurred. Keep both disabled. Use mocked tests for source mutation rejection; never attempt a production source write.
 
 ## Current phase / next task
-Final validation/review phase. Run the full suite and static build after final changes, implementation checkpoint is pushed to feature/ap-tools-2; open a draft PR and verify its test/build check. Record the PR URL and head SHA here. Do not merge/deploy or activate production spreadsheet writes. After review, the exact next external tasks are owner Google Cloud setup, source URL configuration, production schema setup approval and authorized live integration verification.
+Review/setup phase. All 62 automated checks and the static build pass locally. Draft PR #1 is open; verify its independent test/build check. Latest relevant implementation commit: 506cd8107a9c1784a8151892f203c6443bac21f9. Do not merge/deploy or activate production spreadsheet writes. After review, the exact next external tasks are owner Google Cloud setup, source URL configuration, production schema setup approval and authorized live integration verification.
 
 ## Tested and remaining verification
 Local UI/mobile checks and mock adapter tests passed. A calculator-reset decoration issue was observed and corrected; pricing breakdown remains after reset. Native print timed out in the embedded browser: saved PDF output/pagination remain unverified. Real OAuth, source refresh, output setup and production synchronization are NOT configured or verified. No 2.0 production deployment is claimed.
+
+## Verified review checkpoint
+- Draft PR: https://github.com/aarondpana/Business-calculator/pull/1
+- Latest implementation commit: 506cd8107a9c1784a8151892f203c6443bac21f9
+- Independent PR test/build run: https://github.com/aarondpana/Business-calculator/actions/runs/51846676942 — completed successfully.
+- Next external task: configure the owner web OAuth client and source URL, explicitly approve output setup, and perform an authorized live integration test. Then review/merge the PR; do not auto-promote.
 
 ## Remaining business decisions
 Final program names and pricing, $3,995 approval, payment terms, session timing, exclusions and target-customer thresholds. Keep editable/proposed until approved. No guarantees are introduced.
