@@ -2,7 +2,7 @@
 
 The `feature/ap-tools-2` branch upgrades the existing static site into Today, CRM, Business Diagnostics, Proposals, Clients, Finance and Performance. Main/production is unchanged until owner review and merge. No production spreadsheet writes are activated by this branch.
 
-Run `npm test` (61 checks) and `npm run build`; no dependencies or installation are required. Production output stays in `dist/`, uses relative assets and hash routes, and deploys through the existing main-only GitHub Pages workflow. The PR verification workflow only tests/builds; it does not publish.
+Run `npm test` (62 checks) and `npm run build`; no dependencies or installation are required. Production output stays in `dist/`, uses relative assets and hash routes, and deploys through the existing main-only GitHub Pages workflow. The PR verification workflow only tests/builds; it does not publish.
 
 Start with [IMPLEMENTATION_PROGRESS.md](IMPLEMENTATION_PROGRESS.md), [IMPLEMENTATION_REPORT.md](IMPLEMENTATION_REPORT.md), [TOOL_AUDIT.md](TOOL_AUDIT.md), and [GOOGLE_SETUP.md](GOOGLE_SETUP.md). The new operational key is `ap-consulting-workspace-v2`. Legacy migration, backup recovery, output setup and synchronization require the corresponding explicit owner actions. Source research is read-only; operational writes are allowlisted to the designated AP Tools CRM spreadsheet. Real website OAuth remains unconfigured until the owner supplies its public client ID and source URL.
 
